@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Astrology UI</title>
+  <link rel="stylesheet" href="/JavaScrept/astrologyApp/index.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- FORM -->
+  <div class="form-section">
+        <h2>Enter Your Details</h2>
+        <form>
+            <div class="form-group">
+                <label>First Name</label>
+                <input type="text" class="firstName" required>
+            </div>
+
+            <div class="form-group">
+                <label>Middle Name</label>
+                <input type="text" class="middleName" required>
+            </div>
+
+            <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" class="lastName" required>
+            </div>
+
+            <div class="form-group">
+                <label>Date</label>
+                <input type="number" placeholder="DD" class="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Month</label>
+                <input type="number" placeholder="MM" class="month" value="" required>
+            </div>
+
+            <div class="form-group">
+                <label>Year</label>
+                <input type="number" placeholder="YYYY" class="year" required>
+            </div>
+
+            <div class="form-group">
+                <label>Time of Birth</label>
+                <input type="time" class="time" required>
+            </div>
+
+            <div class="form-group">
+                <label>Age</label>
+                <input type="number" class="age" required>
+            </div>
+            <div class="form-group">
+                
+                <input type="submit" class="submitbtn" Submit >
+            </div>
+
+        </form>
+
+    </div>
+
+    
+    
+  <!-- OUTPUT -->
+  <div class="output-section">
+    <h2>Your Prediction</h2>
+
+    <div class="output-box">
+      <p class="greet"> </p>
+      <p class="first"> </p>
+      <p class="second"></p>
+      <p class="thridth"></p>
+      <p class="fourth"></p>
+      <p class="fifth"> </p>
+      <p class="sixth"> </p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+<script src="/JavaScrept/astrologyApp/index.js"></script>
+</html>
